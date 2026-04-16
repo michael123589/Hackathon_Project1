@@ -1,0 +1,33 @@
+{
+    "Language": "he",
+
+    "Moderation_Settings": {
+        "scan_seconds": 10,
+        "violation_trigger": 0.8,
+        "max_messages_per_list": 50,
+        "auto_actions": {
+            "auto_warn": true,
+            "send_admin_alert": true,
+            "timeout": {
+                "enabled": true,
+                "trigger": 0.9,
+                "duration_seconds": 2
+            },
+            "kick": {
+                "enabled": false,
+                "trigger": 0.95
+            },
+            "ban": {
+                "enabled": false,
+                "trigger": 1.0
+            }
+        }
+    },
+
+    "Server_Rules": "1. No hate speech or discrimination.\n2. No spamming or flooding the chat.\n3. No sharing of illegal content.\n4. No harassment or bullying.\n5. Follow Discord Terms of Service.",
+    "Admin_Bot_Token": "create token here: https://discord.com/developers/applications",
+    "Admin_Channel": 0,
+    "keys": [
+        "create a new key here: https://aistudio.google.com/app/api-keys"
+    ]
+}
